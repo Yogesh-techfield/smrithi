@@ -1,4 +1,4 @@
-# SmritiSathi
+# SmritiSathi Report 
 
 ### AI-Based Cognitive Gaming and Memory Assistance Platform for Elderly Dementia Patients in North Eastern Region (NER)
 
@@ -27,6 +27,7 @@ The system consists of independent microservices:
 - **Memory & Sync Service** (Port 5002): Memory graph traversal, medicine reminders, offline data sync, and caregiver alerts.
 - **Frontend** (Port 80): Static web interface with audio assistance.
 - **Databases**: PostgreSQL (5432) and Redis (6379) for queuing and alert state.
+
 
 ---
 
