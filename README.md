@@ -42,3 +42,8 @@ After completion, Terraform will output the public IP and web URL of your EC2 in
 
 ---
 
+## 3. Project Report & Evaluation
+- **Submitted by**: Yogesh (`ym822963@gmail.com`)
+- **Evaluated by**: Mam Arshiya (Faculty Evaluator)
+- **Project Report (Google Drive)**: [SmritiSathi_Project_Report.pdf](https://drive.google.com/file/d/120oCWmLBmz6ievfCvGw4NcnQrW9SK7TD/view?usp=drivesdk)
+
